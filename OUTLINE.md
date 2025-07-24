@@ -57,6 +57,12 @@ We are developing a simulated AI-powered intrusion detection and firmware integr
 5. **Visualization**:
    - Displays incident timelines, metrics, and system health (if dashboard is implemented)
 
+
+## Proposed Architecture : 
+
+<img width="597" height="643" alt="image" src="https://github.com/user-attachments/assets/8275f7b5-618a-4205-bbd4-8684b6f94912" />
+
+
 ## Expected Deliverables
 
 - Fully functioning anomaly detection engine for simulated BMC and network data
