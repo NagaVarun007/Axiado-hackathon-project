@@ -1,4 +1,4 @@
-# 🔒 AI-Powered BMC Intrusion Detection System
+#  AI-Powered BMC Intrusion Detection System
 
 ## 🎯 Project Overview
 
@@ -228,7 +228,53 @@ For questions or issues:
 3. Test individual components
 4. Check logs for error messages
 
----
+## 👥 Team Contributions
+
+### **Sandeep: Core AI System Components** 🤖
+**Files Responsible For:**
+- `ml_model.py` - Isolation Forest ML model for anomaly detection
+- `feature_extraction.py` - Feature extraction from BMC telemetry data
+- `mock_data.py` - Simulated BMC telemetry and network event generation
+- `check_redfish.py` - Redfish API connectivity and system discovery
+- `requirements.txt` - Python dependencies management
+
+**Key Contributions:**
+✅ **Machine Learning Model**: Implemented Isolation Forest algorithm for unsupervised anomaly detection  
+✅ **Feature Engineering**: Created feature extraction pipeline for BMC telemetry data  
+✅ **Data Simulation**: Built realistic mock data generation for testing  
+✅ **API Integration**: Developed Redfish API connectivity for BMC communication  
+✅ **Core System**: Established the foundation for AI-powered detection
+
+### **Varun: Blockchain & Security** 🔗
+**Files Responsible For:**
+- `blockchain_firmware.py` - Blockchain-based firmware integrity system
+- `firmware_check.py` - Firmware hash verification and tampering detection
+- `firmware_blockchain.json` - Blockchain data storage
+- `FINAL_PROJECT_SUMMARY.md` - Complete project documentation
+- `PROJECT_SUMMARY.md` - Technical project summary
+
+**Key Contributions:**
+✅ **Blockchain Implementation**: Built tamperproof blockchain for firmware verification  
+✅ **Supply Chain Security**: Implemented end-to-end firmware integrity checking  
+✅ **Real-time Verification**: Created dynamic blockchain metrics and live updates  
+✅ **Tampering Detection**: Developed immediate firmware modification detection  
+✅ **Documentation**: Comprehensive project documentation and summaries
+
+### **Dilip: Dashboard & UI** 🎨
+**Files Responsible For:**
+- `dashboard.py` - Main Streamlit dashboard with all UI components
+- `email_alerts.py` - Email notification system with HTML templates
+- `email_config.json` - Email configuration settings
+- `EMAIL_SETUP.md` - Detailed email setup guide
+- `DEPLOYMENT_GUIDE.md` - Production deployment instructions
+- `.gitignore` - Git ignore rules
+
+**Key Contributions:**
+✅ **Streamlit Dashboard**: Built comprehensive real-time monitoring interface  
+✅ **Email Alert System**: Implemented professional HTML email notifications  
+✅ **User Interface**: Created intuitive controls and visualizations  
+✅ **Configuration Management**: Developed email and deployment guides  
+✅ **User Experience**: Designed responsive and interactive dashboard features
 
 **Built with ❤️ by Team SVD**  
 *Advanced AI-Powered BMC Security System*
