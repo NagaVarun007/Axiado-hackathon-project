@@ -1,5 +1,7 @@
 #  AI-Powered BMC Intrusion Detection System
 
+*Youtube Video Link:* https://youtu.be/AMkk5THaHMM
+
 ## 🎯 Project Overview
 
 An advanced **AI-powered Baseboard Management Controller (BMC) intrusion detection system** that combines machine learning, blockchain technology, and real-time monitoring to protect server infrastructure from sophisticated cyber threats.
